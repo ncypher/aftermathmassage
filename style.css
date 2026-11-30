@@ -41,7 +41,7 @@ h1 em, h2 em { font-weight: 400; color: var(--pine); }
 .ripples { position: absolute; z-index: -1; pointer-events: none; width: 59%; height: 61%; bottom: -1px; right: -1px; opacity: .46; background: repeating-radial-gradient(ellipse at 106% 117%, transparent 0 8px, #b7c3ac 8.3px 9px, transparent 9.3px 12px); mask-image: linear-gradient(132deg, transparent 31%, #000 94%); }
 .hero-image { position: relative; overflow: hidden; min-height: 27rem; }
 .hero-image img, .detail-photo img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
-.hero-image img { object-position: 54% center; }
+.hero-image img { object-position: center center; }
 .wrap { max-width: 97rem; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6%; padding: clamp(4rem, 7vw, 7rem) var(--gutter); }
 h2 { font-size: clamp(2.8rem, 4.6vw, 4.9rem); line-height: 1.02; letter-spacing: -.052em; }
 .approach .kicker, .visit .kicker { margin-bottom: 1.2rem; }
@@ -69,13 +69,13 @@ footer { background: #eceee3; border-top: 1px solid var(--rule); }
  .brand { gap: .55rem; }
  .brand strong { font-size: 1.18rem; }
  .brand small { font-size: .69rem; letter-spacing: .09em; }
- .brand img { width: 36px; height: 36px; }
+ .brand img { width: 46px; height: 46px; }
  nav { gap: 1rem; }
  nav a { font-size: .88rem; }
  .hero { grid-template-columns: 1fr; }
  .intro { padding: 3.2rem var(--gutter) 3.4rem; }
  h1 { font-size: clamp(4.6rem, 11.5vw, 6rem); }
- .hero-image { min-height: 0; aspect-ratio: 1.75; }
+ .hero-image { min-height: 0; aspect-ratio: 3 / 2; }
  .wrap { gap: 2rem; }
  .approach, .visit { grid-template-columns: 1fr; }
  .modality { grid-template-columns: 1fr; }
@@ -120,3 +120,10 @@ footer { background: #eceee3; border-top: 1px solid var(--rule); }
 .guide dd:last-child { margin-bottom: 0; }
 .guide dd a { text-decoration: underline; text-underline-offset: .16rem; }
 @media (max-width: 760px) { .guide { grid-template-columns: 1fr; } }
+
+.relief-equation { width: min(100%, 27rem); height: auto; margin: 1.5rem 0; }
+
+.room-caption { position: absolute; right: .75rem; bottom: .75rem; padding: .18rem .5rem; background: #262b24d9; color: white; font-size: .72rem; }
+.barefoot-copy h3 { margin: 1.6rem 0 0; font: 500 1.45rem/1.25 var(--serif); }
+.barefoot-copy h3 + p:not(.kicker) { margin-top: .45rem; }
+.barefoot-copy .text-link { margin-top: 1rem; }
