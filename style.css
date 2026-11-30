@@ -122,3 +122,8 @@ footer { background: #eceee3; border-top: 1px solid var(--rule); }
 @media (max-width: 760px) { .guide { grid-template-columns: 1fr; } }
 
 .relief-equation { width: min(100%, 27rem); height: auto; margin: 1.5rem 0; }
+
+.room-caption { position: absolute; right: .75rem; bottom: .75rem; padding: .18rem .5rem; background: #262b24d9; color: white; font-size: .72rem; }
+.barefoot-copy h3 { margin: 1.6rem 0 0; font: 500 1.45rem/1.25 var(--serif); }
+.barefoot-copy h3 + p:not(.kicker) { margin-top: .45rem; }
+.barefoot-copy .text-link { margin-top: 1rem; }
