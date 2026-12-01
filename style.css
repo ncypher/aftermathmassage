@@ -127,3 +127,25 @@ footer { background: #eceee3; border-top: 1px solid var(--rule); }
 .barefoot-copy h3 { margin: 1.6rem 0 0; font: 500 1.45rem/1.25 var(--serif); }
 .barefoot-copy h3 + p:not(.kicker) { margin-top: .45rem; }
 .barefoot-copy .text-link { margin-top: 1rem; }
+
+/* Kintsugi concept */
+:root { --paper:#faf7ef; --ink:#302e29; --pine:#594421; --muted:#615a4e; --rule:#d8cdb8; --clay:#ab843b; }
+.hero { grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); background:#302f2d; color:#fff8ec; align-items:center; }
+.intro { padding-block:clamp(3rem,6vw,6rem); }
+.hero h1 em, .hero .kicker { color:#edcb81; }
+.hero .lead { color:#ede6d8; max-width:34em; }
+.hero .button { color:#29241c; background:#e6c47d; }
+.hero .button:hover { background:#f3dba7; }
+.bowl-art { margin:0 4% 0 0; }
+.bowl-art img, .room-study { width:100%; height:auto; }
+.training { max-width:38rem; }
+.practitioner, footer { background:#eee6d8; }
+.portrait { width:min(100%,22rem); max-width:none; aspect-ratio:4/5; justify-self:center; overflow:hidden; border-radius:48% 48% 4px 4px; }
+.portrait img { width:100%; height:100%; object-fit:cover; object-position:76% center; border-radius:0; }
+.guide { background:#363431; }
+@media(max-width:760px) {
+ .hero { grid-template-columns:1fr; }
+ .bowl-art { margin:0 auto 1.4rem; width:95%; max-width:38rem; }
+ .intro { padding-bottom:1.2rem; }
+ .portrait { width:min(82%,19rem); justify-self:center; }
+}
